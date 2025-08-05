@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Poker Settlement</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Poker Settlement</h1>
+    <p>Enter each player’s name, buy-in, and final amount. Totals must match.</p>
+
+    <div id="players-section">
+      <table id="players-table">
+        <thead>
+          <tr><th>Name</th><th>Buy-in</th><th>Final</th><th>Remove</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <div class="form-row">
+        <input id="name" placeholder="Name" />
+        <input id="buyin" placeholder="Buy-in" type="number" step="0.01" />
+        <input id="final" placeholder="Final Amount" type="number" step="0.01" />
+        <button id="add-btn">Add / Update</button>
+      </div>
+    </div>
+
+    <button id="settle-btn">Settle</button>
+    <div id="error" class="error"></div>
+    <div id="result" style="display:none;">
+      <h2>Nets</h2>
+      <div id="nets"></div>
+      <h2>Transactions</h2>
+      <div id="transactions"></div>
+    </div>
+  </div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
